@@ -1,25 +1,30 @@
-# Adrian Wedd — systems architect (Tasmania)
+# Adrian Wedd — AI Researcher · Systems Architect · Creative Technologist
 
-I build evaluation infrastructure for agentic AI and ship the surrounding tooling — MCP servers, voice and embodied interfaces, ops plumbing. Seven years at Tasmania's Department of Communities; wrote Homes Tasmania's first generative-AI policy. No formal degree.
+I build and investigate systems across software engineering, environmental and geospatial data, AI, creative technology and public-interest research. Increasingly I work through AI agents: framing the problem, designing the architecture and experiments, directing implementation, and verifying the result against evidence and real-world constraints.
 
-## Now
+Failure modes are one strong thread, not the whole practice. Other work begins in curiosity, beauty, play, care, institutional frustration, or a useful thing that does not exist yet.
 
-- **[failure-first](https://failurefirst.org)** — adversarial evaluation framework for agentic AI. 13,988 scenarios across 414 attack classes; multi-model vulnerability runs. *(research repo private)*
-- **[spark](https://github.com/adrianwedd/spark)** — persistent embodied AI resident, not a chatbot in a chassis: continuous memory, provenance-tracked authority, deterministic crisis fallbacks. Built on PiCar-X + Raspberry Pi for a neurodivergent kid.
-- **[afterwords](https://github.com/adrianwedd/afterwords)** — zero-shot voice cloning on Apple Silicon. Gives Claude Code a voice. ~15 voices included.
-- **[rlm-mcp](https://github.com/adrianwedd/rlm-mcp)** — MCP server implementing the Recursive Language Model pattern. Lets Claude Code work over 1M+ character documents via session-based chunking and BM25.
+## Selected work
 
-## Shipped
+- **[Crapwatch](https://crapwatch.pages.dev)** — provenance-preserving environmental data engineering over 77 TasWater review PDFs, with a public evidence wall, map and methodology.
+- **[Understory](https://understory.wedd.au/region)** — parcel-scale GIS and evidence-led decision support built from Tasmanian planning, cadastral and environmental data.
+- **[tasmania.wtf](https://tasmania.wtf)** — document-based investigation of Tasmania's proposed AI data centres: electricity, public claims, decisions and missing terms.
+- **[Undertow Radio](https://undertow.wtf)** — a live generative radio station with retained recordings, an autonomous resident DJ, a programme clock and continuous broadcast.
+- **[LulzBench](https://lulzbench.com)** — independent research into comic framing and AI safety behaviour, with failed specimens and denominator corrections kept visible.
+- **[Failure First](https://failurefirst.org)** — adversarial evaluation infrastructure for agentic and embodied AI.
+- **[Afterwords](https://adrianwedd.github.io/afterwords)** — local zero-shot voice cloning on Apple Silicon.
+- **[This Wasn't in the Brochure](https://thiswasntinthebrochure.wtf)** — a published, neurodiversity-affirming co-parenting guide in four localised editions.
 
-- **[thiswasntinthebrochure.wtf](https://thiswasntinthebrochure.wtf)** — co-parenting ADHD, autism, PDA & ODD. Four localised editions (AU/UK/US/NZ), ≥70% peer-reviewed citations.
-- **[Agentic-Index](https://github.com/adrianwedd/Agentic-Index)** — scored, curated catalogue of autonomous AI tooling.
-- **[adrianwedd.com](https://adrianwedd.com)** — living workshop. AI safety writing, NotebookLM-generated audio + cinematic video on every post, Astro 6 + Tailwind 4.
-- Client work: [Evolve Chiropractic](https://evolvechiropractictas.com), Wolf Clan Zen Do Kai, Tassie Mini-Z, Clutterbusters, Readings with Rowena.
+## Background and method
 
-## Stack
+Eleven years inside Tasmanian public institutions, including nearly eight years at Homes Tasmania. I worked across systems integration, automation, security-program delivery and a large vendor-built Java/Spring housing-management system, and wrote Homes Tasmania's first generative-AI policy before deployment.
 
-Python, TypeScript, Bash. Anthropic SDK, MCP, LangGraph, OpenRouter, vLLM, Ollama. FastAPI, Astro, Cloudflare Workers + R2, PostgreSQL, Redis. Pytest, Playwright, custom adversarial harnesses.
+I have no formal degree. I have been programming and hacking since childhood, with fifteen years of paid infrastructure, security and delivery work and a long independent technical and creative practice. AI-assisted implementation is now part of how I work; problem formulation, architecture, investigation, creative direction, evidence, review and acceptance remain my responsibility.
+
+## Current stack
+
+Python, TypeScript, JavaScript, Bash and PowerShell. MCP, OpenRouter, vLLM and Ollama. FastAPI, Astro, Cloudflare Workers and R2, PostgreSQL, Redis, Docker and GitHub Actions. Pytest, Playwright, geospatial tooling and custom evaluation harnesses.
 
 ## Links
 
-[adrianwedd.com](https://adrianwedd.com) · [failurefirst.org](https://failurefirst.org) · [thiswasntinthebrochure.wtf](https://thiswasntinthebrochure.wtf) · [status](https://upptime.adrianwedd.com)
+[adrianwedd.com](https://adrianwedd.com) · [CV](https://cv.adrianwedd.com) · [writing](https://adrianwedd.com/blog/) · [projects](https://adrianwedd.com/projects/)
