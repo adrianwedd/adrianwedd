@@ -1,21 +1,21 @@
 {
 "station": "Grove (Cygnet Area)",
 "coordinates": "-43.1647,147.0584",
-"temperature": "23.0",
-"apparent_temperature": "20.6",
-"humidity": "56",
+"temperature": "24.3",
+"apparent_temperature": "22.2",
+"humidity": "55",
 "wind_direction": "E",
 "wind_speed_kmh": "19",
-"wind_gust_kmh": "24",
+"wind_gust_kmh": "33",
 "pressure_hpa": "N/A",
 "rainfall_mm": "0.0",
 "conditions": "-",
 "weather_emoji": "☀️",
 "comfort_level": "Perfect 😌",
-"observation_time": "20261212053000",
-"updated_at": "2026-12-12T06:01:32Z",
+"observation_time": "20261213053000",
+"updated_at": "2026-12-13T06:01:32Z",
 "visualizations": {
-  "temperature_bar": "█████░░░░░",
+  "temperature_bar": "██████░░░░",
   "humidity_bar": "█████░░░░░",
   "wind_bar": "███░░░░░░░"
 }
